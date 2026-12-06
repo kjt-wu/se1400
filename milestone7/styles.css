@@ -1,0 +1,284 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+body {
+    background-color: #fff5f5;
+    color: #301717;
+    font-family: "Funnel Sans", sans-serif;
+    margin: 0px;
+    padding: 5px;
+}
+
+.page-grid {
+    display: grid;
+    grid-template-columns: minmax(0px, 1fr) repeat(6, minmax(0, 175px)) minmax(0px, 1fr);
+}
+
+header {
+    grid-column: 1 / -1;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: #301717;
+    font-family: "Fraunces", serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    position: relative;
+    text-decoration: none;
+    margin: 0px 5px 5px 5px;
+}
+
+#current {
+    color: #BE6A6B;
+}
+
+nav a::after { /* This code taken from the labs */
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #F1ABAC;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover::after {
+    transform: scaleX(1);
+    transform-origin: center;
+}
+
+#current::after {
+    background: #BE6A6B;
+    transform: scaleX(1);
+}
+
+hr {
+    background-image: repeating-linear-gradient(90deg, #F1ABAC 0, #F1ABAC 15px, #BE6A6B 15px, #BE6A6B 20px); /* I'd like to make this start from the center and grow out equally in both directions instead of just growing from the right? Is this possible?*/
+    border: 0px;
+    border-radius: 10px;
+    height: 15px;
+}
+
+main {
+    display: grid;
+    grid-column: 1 / -1;
+    padding: 10px;
+}
+
+#home_about {
+    grid-column: 2 / -2;
+}
+
+#home_about img {
+    float: left;
+    width: clamp(5rem, 15vw, 15rem);
+    padding: 1rem;
+}
+
+#imagegrid {
+    display: grid;
+    gap: 20px;
+    grid-area: 2 / 2 / 3 / -2;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin: auto;
+    max-width: 850px;
+    width: 100%;
+}
+
+#imagegrid div {
+    aspect-ratio: 1 / 1;
+    background-color: #BE6A6B;
+    background-size: cover;
+    color: #fff5f5;
+    border-radius: 20px;
+    font-size: 1.3rem;
+    padding: 10px;
+}
+
+#imagegrid div:first-child {
+    background-image: url(img/bg_worm.jpg);
+}
+
+#imagegrid div:nth-child(3) {
+    background-image: url(img/bg_gummiworms.jpg);
+}
+
+#imagegrid div:nth-child(5) {
+    background-image: url(img/bg_hats.jpg);
+}
+
+#product_intro {
+    grid-area: 3 / 2 / 4 / -2;
+}
+
+footer {
+    font-style: italic;
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+h1, h2, h6 {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    color: #BE6A6B;
+    font-weight: normal;
+}
+
+a {
+    color: #BE6A6B;
+}
+
+.news {
+    border: 2px dashed #BE6A6B;
+    border-radius: 10px;
+    display: flow-root;
+    margin-bottom: 0.5rem;
+    padding: 5px;
+}
+
+.news h2 {
+    margin-bottom: 0px;
+}
+
+.news h6 {
+    margin-top: 0px;
+}
+
+.news img {
+    float: left;
+    height: 7.5rem;
+    padding: 0px 10px 5px;
+}
+
+.products-container {
+    align-items: stretch;
+    display: grid;
+    gap: 0.5rem;
+    grid-auto-rows: 1fr;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-rows: 1fr;
+}
+
+.product {
+    border-radius: 15px;
+    transition: background 0.2s ease;
+    text-align: center;
+}
+
+.product img {
+    max-height: 200px;
+    max-width: 250px;
+    pointer-events: none;
+}
+
+.modal-overlay {
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    inset: 0;
+    justify-content: center;
+    opacity: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 20px;
+    pointer-events: none;
+    position: fixed;
+    transition: opacity 0.2s ease;
+}
+
+.modal-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-box {
+    background: #fff5f5;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.modal-box h2 {
+    text-align: center;
+}
+
+.modal-box img {
+    display: block;
+    margin: auto;
+    max-height: 45vw;
+    max-width: 45vw;
+    pointer-events: none;
+}
+
+button[id = "close-button"] {
+    cursor: pointer;
+    float: right;
+    font-size: 1.5rem;
+}
+
+form * {
+    display: block;
+    font-family: "Funnel Sans", sans-serif;
+}
+
+fieldset {
+    border: 2px solid #F1ABAC;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+legend {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+}
+
+input {
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 99%;
+}
+
+button[type = "button"] {
+    font-family: "Funnel Sans", sans-serif;
+    margin-bottom: 10px;
+}
+
+@media (max-width < 992px) {
+    .page-grid {
+        grid-template-columns: minmax(0px, 1fr) repeat(6, minmax(0, 128px)) minmax(0px, 1fr);
+    }
+}
+
+@media (max-width < 768px) {
+    .page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #imagegrid div:first-child {
+        background-image: url(img/bg_worm_small.jpg);
+    }
+
+    #imagegrid div:nth-child(3) {
+        background-image: url(img/bg_gummiworms_small.jpg);
+    }
+
+    #imagegrid div:nth-child(5) {
+        background-image: url(img/bg_hats_small.jpg);
+    }
+}

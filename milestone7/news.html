@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>News - Worms Wearing Hats Inc.</title>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <link rel = "stylesheet" href = "styles.css">
+        <script defer src = "news.js"></script>
+    </head>
+    <body>
+        <div class = "page-grid">
+            <header>
+                <h1>Worms Wearing Hats Inc.</h1>
+                <nav>
+                    <a href = "index.html">Home</a>
+                    <a href = "about.html">About</a>
+                    <a id = "current">News</a>
+                    <a href = "products.html">Products</a>
+                    <a href = "contact.html">Contact</a>
+                </nav>
+                <hr>
+            </header>
+            <main>
+                <label for = "search">Search news...</label>
+                <input type = "search" id = "search">
+                <button type = "button">Sort oldest to newest</button>
+                <section>
+                    <!-- News items injected here via javascript -->
+                </section>
+            </main>
+            <footer>
+                <hr>
+                Last updated 2026. All rights reserved.
+            </footer>
+        </div>
+
+        <script>
+            const news_items = [
+                {
+                    title: "National Hat Day 2026",
+                    img_src: "awmm_hat.jpg",
+                    img_caption: "A 19th century silk top hat from the collection of the Auckland War Memorial Museum.",
+                    date: new Date("2026-01-15"),
+                    content: `<p>Today, January 15th, is National Hat Day! The basis of this holiday seemingly dates back to the late 1800s, where a story originated about how a haberdasher named John Hetherington invented the top hat and wore it in public on January 15th, 1797, ultimately causing an uproar from the sheer stylishness of the hat. While the story is likely untrue, as the history of the top hat begins as soon as the 1770s, it is a testament to the power of hats that people could believe a new style of hat would have such power.</p>
+                    
+                    <p>On this holiday, celebrate the timeless power of hats by wearing one of your own, gifting the joy of a new hat to a friend, or perhaps even inventing your own new style of hat? It may yet be possible to create a hat so stylish that it rouses a howling mob, after all (and if you succeed, we at Worms Wearing Hats Inc. should love to someday see a worm wearing it).</p>`
+                },
+                {
+                    title: "World Earthworm Day 2026",
+                    img_src: "earthworm_stamp.jpg",
+                    img_caption: "A Faroese stamp depicting an earthworm, by artist Bárður Jákupsson.",
+                    date: new Date("2026-10-21"),
+                    content: `<p>Today, October 21st, is World Earthworm Day! This holiday was created by the Earthworm Society of Britain in 2016 to commemorate the date of publication of Charles Darwin's book <i>The Formation of Vegetable Mould Through the Action of Worms</i> and celebrate the hard work of earthworms.</p>
+                    <p>On this holiday, show respect for your local earthworms by avoiding walking on soil, informing friends of the holiday and the crucial role of earthworms in our ecosystem, or enjoying any earthworm memorabilia you can find or create. If you are lucky enough to celebrate World Earthworm Day on a rainy day, you may be able to catch a glance of the lumbricid celebrities themselves!</p>`
+                },
+                {
+                    title: "Worms Wearing Hats Inc. Website Launch",
+                    img_src: "worm_cap.jpg",
+                    img_caption: "A worm wearing a bright green baseball cap among grass and plant litter.",
+                    date: new Date("2026-12-5"),
+                    content: `<p>After months of work, the official Worms Wearing Hats Inc. website is finally available to the public! It has taken much effort, but it has only renewed our love for our cause. It is our hope that this will make it easier than ever for the people of this world to discover the joy of worms wearing hats. Please enjoy browsing at your leisure!</p>`
+                }
+            ];
+        </script>
+    </body>
+</html>

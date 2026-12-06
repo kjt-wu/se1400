@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Contact - Worms Wearing Hats Inc.</title>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <link rel = "stylesheet" href = "styles.css">
+        <script defer src = "contact.js"></script>
+    </head>
+    <body>
+        <div class = "page-grid">
+            <header>
+                <h1>Worms Wearing Hats Inc.</h1>
+                <nav>
+                    <a href = "index.html">Home</a>
+                    <a href = "about.html">About</a>
+                    <a href = "news.html">News</a>
+                    <a href = "products.html">Products</a>
+                    <a id = "current">Contact</a>
+                </nav>
+                <hr>
+            </header>
+            <main>
+                <p>We are happy to respond to any and all inquiries regarding worms, hats, or worms wearing hats. Please note that if your inquiry does not pertain to our business, we will most likely not answer it.</p>
+                <form method = "post">
+                    <fieldset>
+                        <legend>Inquiry</legend>
+                        <label for = "name">Name</label>
+                        <input type = "name" id = "name" name = "name" required>
+                        <label for = "message">Your message</label>
+                        <textarea id = "message" name = "message" rows = "5" required></textarea>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Contact information</legend>
+                        <label for = "communication">Preferred method of communication</label>
+                        <select id = "communication" name = "communication">
+                            <option value = "email">E-mail</option>
+                            <option value = "phone">Phone</option>
+                        </select>
+                        <label for = "email">E-mail address</label>
+                        <input type = "email" id = "email" name = "email" pattern = ".+@.+\..+" placeholder = "worm@example.com" required>
+                        <label for = "phone">Phone number</label>
+                        <input type = "hidden" id = "phone" name = "phone" placeholder = "(555) 555-5555" required>
+                    </fieldset>
+                    <button type = "submit">Send</button>
+                </form>
+            </main>
+            <footer>
+                <hr>
+                Last updated 2026. All rights reserved.
+            </footer>
+        </div>
+    </body>
+</html>

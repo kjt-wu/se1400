@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Products - Worms Wearing Hats Inc.</title>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <link rel = "stylesheet" href = "styles.css">
+        <script defer src = "products.js"></script>
+    </head>
+    <body>
+        <div class = "page-grid">
+            <header>
+                <h1>Worms Wearing Hats Inc.</h1>
+                <nav>
+                    <a href = "index.html">Home</a>
+                    <a href = "about.html">About</a>
+                    <a href = "news.html">News</a>
+                    <a id = "current">Products</a>
+                    <a href = "contact.html">Contact</a>
+                </nav>
+                <hr>
+            </header>
+            <main>
+                <label for = "search">Search products...</label>
+                <input type = "search" id = "search">
+                <button type = "button">Sort Z to A</button>
+                <section class = "products-container">
+                    <!-- Products injected here via javascript -->
+                </section>
+                <div class = "modal-overlay">
+                    <div class = "modal-box">
+                        <p>please work</p>
+                    </div>
+                </div>
+            </main>
+            <footer>
+                <hr>
+                Last updated 2026. All rights reserved.
+            </footer>
+        </div>
+
+        <script>
+            const products = [
+                {
+                    title: "Worm Wearing a Campaign Hat",
+                    img_src: "worm_campaign.jpg",
+                    alt_text: "A large worm on the ground wearing a white campaign hat.",
+                    description: `This rather large worm radiates a sense of dignity, facing off into the distance with its campaign hat partially obscuring its front from our view. Its hat gives it the look of a park ranger. Perhaps it is gazing out onto the natural lands it so diligently takes care of, wondering what beautiful views the next day might bring... of course, worms don't have eyes, but surely there is no need for them when the scenery is in your <i>heart</i>.`
+                },
+                {
+                    title: "Worm Wearing a Green Cap",
+                    img_src: "worm_cap.jpg",
+                    alt_text: "A worm wearing a bright green baseball cap among grass and plant litter.",
+                    description: `In the midst of green blades of grass, this hip and fashionable worm sports a green baseball cap that shines a more bright and striking hue than nature itself. It is as if the whole world around it exists to accentuate its on-point fashion. This worm shows us that our environment should not be a hindrance to the things we want to achieve and become, but rather a stepping stone to reaching heights greater than we could have ever imagined. There is truly no philosophy greater than that of the worm.`
+                },
+                {
+                    title: "Worm Wearing a Fedora",
+                    img_src: "worm_fedora.jpg",
+                    alt_text: "A worm wearing a tan fedora on a wet stone path.",
+                    description: "It is a pensive, rainy day, and this worm is caught up in the mood, slinking along with a stylish fedora that gives it the air of a brooding private eye. Though the average person might grow listless on rainy days, the worm sees a beauty in them that many miss entirely, and dedicates itself to its handsome style no matter the time or place. If we think of the joy of the worm in these times, we can learn to share that joy with it."
+                },
+                {
+                    title: "Worm Wearing a Leprechaun Hat",
+                    img_src: "worm_leprechaun.jpg",
+                    alt_text: "An outstretched hand that is holding a worm wearing a leprechaun hat.",
+                    description: "This picture represents us, true aficionados of worms wearing hats, who now seek to pass our understanding and our happiness onto another. We extend a hand to anyone willing to take it, and even to those who are not. Even if it takes you a while to see it, the joy of worms wearing hats will surely pierce through your heart in time, especially when it is a leprechaun hat they are wearing."
+                },
+                {
+                    title: "Worm Wearing a Party Hat",
+                    img_src: "worm_party.jpg",
+                    alt_text: "A worm emerging from a pile of gravel wearing a red party hat with many colorful dots.",
+                    description: "This is a true encapsulation of the beauty of the unknown. Is this worm going to a party, or coming from one? What were they celebrating? A birthday? A momentous accomplishment? A worm-specific event the likes of which we, as mere humans, may never be able to understand? Whatever the case may be, one fact stands undeniable: that party hat is incredibly cute."
+                },
+                {
+                    title: "Worm Wearing a Peaked Cap",
+                    img_src: "worm_peaked.jpg",
+                    alt_text: "A worm in a pile of dark soil wearing a peaked military cap.",
+                    description: "This worm has a cold and somber air about it, as though it is contemplating the duties it must perform for the good of wormkind, no matter the physical or emotional difficulty. Even the lives of worms wearing hats cannot always be easy and pleasurable at all times. Yet the worm will never yield, for it knows that it is on the back of its toil that happiness is built. They are not opposites, but two sides of the same coin. And so the noble worm persists endlessly."
+                }
+            ]
+        </script>
+    </body>
+</html>
