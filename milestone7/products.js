@@ -62,7 +62,6 @@ products_zone.addEventListener("click", function(event) {
     overlay.classList.add("open");
     const product_data = products.find(p => p.title === item.innerText);
     box.innerHTML = `
-        <button id = "close-button" aria-label = "Close">×</button>
         <h2>${product_data.title}</h2>
     `;
 /*
