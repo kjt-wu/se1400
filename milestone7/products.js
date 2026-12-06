@@ -63,17 +63,11 @@ products_zone.addEventListener("click", function(event) {
     const product_data = products.find(p => p.title === item.innerText);
     box.innerHTML = `
         <button id = "close-button" aria-label = "Close">×</button>
-        <h2>a</h2>
-        <img src = "img/worm.png" alt = "a">
-        <p>a</p>
-        <h2><a href = "img/worm.png" download>Download image ▷</a></h2>
-    `;
-/*
         <h2>${product_data.title}</h2>
         <img src = "img/${product_data.img_src}" alt = "${product_data.alt_text}">
         <p>${product_data.description}</p>
         <h2><a href = "img/${product_data.img_src}" download>Download image ▷</a></h2>
-*/
+    `;
 
     close_button = document.querySelector("button[id = 'close-button']");
     close_button.addEventListener("click", function() {
