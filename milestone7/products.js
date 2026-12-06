@@ -61,7 +61,6 @@ products_zone.addEventListener("click", function(event) {
     if (!item) return;
     overlay.classList.add("open");
     const product_data = products.find(p => p.title === item.innerText);
-    box.innerHTML = `<p>what da freak</p>`;
     box.innerHTML = `
         <button id = "close-button" aria-label = "Close">×</button>
         <h2>${product_data.title}</h2>
@@ -69,6 +68,7 @@ products_zone.addEventListener("click", function(event) {
         <p>${product_data.description}</p>
         <h2><a href = "img/${product_data.img_src}" download>Download image ▷</a></h2>
     `;
+    box.innerHTML = `<p>??????????????????????????????????? ??? ??? ??</p>`;
 
     close_button = document.querySelector("button[id = 'close-button']");
     close_button.addEventListener("click", function() {
